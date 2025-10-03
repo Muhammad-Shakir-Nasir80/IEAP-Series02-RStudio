@@ -1,7 +1,7 @@
 ---
 title: "IEAP-2025 Series 02 RStudio: Data Mining and Statistical Tests"
 author: Muhammad Shakir Nasir
-date: "`r format(Sys.Date(), '%d %B, %Y')`"
+date: 10/2/2025
 output: html_document
 ---
 
