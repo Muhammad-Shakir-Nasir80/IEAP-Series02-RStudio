@@ -6,9 +6,6 @@ This project demonstrates foundational data analysis techniques for clinical sci
 ## 👨‍💻 Author
 **Muhammad Shakir Nasir**
 
-## 📅 Date
-Current Date
-
 ## 🔍 Analysis Sections
 
 ### Part 1: Correlation & Linear Regression
